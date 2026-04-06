@@ -93,23 +93,23 @@ node svr.js
 
 ### 1. 홈 화면
 
-![홈 화면](./홈화면.png)
+<img width="439" height="249" alt="Image" src="https://github.com/user-attachments/assets/38b6f34a-e212-4a65-8d34-6267208876a8" />
 
 ### 2. 시간표 생성기
 
-![시간표 생성기](./시간표생성기.png)
+<img width="434" height="240" alt="Image" src="https://github.com/user-attachments/assets/42f9b59f-3f84-44d5-93c7-7dbff87ea3f2" />
 
 ### 3. 필터링 옵션
 
-![필터링 옵션](./필터링옵션.png)
+<img width="296" height="231" alt="Image" src="https://github.com/user-attachments/assets/3c2b7c1e-9dc4-489d-8fc1-d38eb360a3d8" />
 
 ### 4. 강의 그룹 지정
 
-![강의 그룹 지정](./강의그룹지정.png)
+<img width="331" height="433" alt="Image" src="https://github.com/user-attachments/assets/8317d7aa-832f-4be7-af74-e0a386844ec7" />
 
 ### 5. 시간표 조합 생성 결과
 
-![시간표 조합 생성 결과](./시간표조합생성결과.png)
+<img width="291" height="284" alt="Image" src="https://github.com/user-attachments/assets/03f680c5-5137-429b-a389-208b3a5a2cc1" />
 
 ## 참고 사항
 
